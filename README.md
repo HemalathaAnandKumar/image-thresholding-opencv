@@ -59,9 +59,8 @@ Compare the results obtained from Global, Adaptive, and Otsu's thresholding meth
 
 ## Developed By
 
-**Name:** JOTHIMANI P
-
-**Register No:** 212224230108
+**Name:** Hemalatha.A
+**Register No:** 212224240056
 
 
 ## PROGRAM
